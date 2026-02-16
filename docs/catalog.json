@@ -129,6 +129,22 @@
     "books": {
       "count": 1,
       "inventoryValue": 4120.48
+    },
+    "sports": {
+      "count": 4,
+      "inventoryValue": 59504.96
+    },
+    "home": {
+      "count": 4,
+      "inventoryValue": 42564.95
+    },
+    "clothing": {
+      "count": 3,
+      "inventoryValue": 84300.00
+    },
+    "electronics": {
+      "count": 3,
+      "inventoryValue": 106385.04
     }
   }
 }
