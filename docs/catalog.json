@@ -1,0 +1,134 @@
+{
+  "metadata": {
+    "email": "24f2001045@ds.study.iitm.ac.in",
+    "version": "f6fa9275"
+  },
+  "products": [
+    {
+      "id": "prod-f6fa9275-001",
+      "name": "Premium Item 1",
+      "category": "books",
+      "price": 36.79,
+      "stock": 112,
+      "rating": 2.7
+    },
+    {
+      "id": "prod-f6fa9275-002",
+      "name": "Elite Item 2",
+      "category": "sports",
+      "price": 479.93,
+      "stock": 28,
+      "rating": 2.8
+    },
+    {
+      "id": "prod-f6fa9275-003",
+      "name": "Pro Item 3",
+      "category": "sports",
+      "price": 29.34,
+      "stock": 78,
+      "rating": 4.8
+    },
+    {
+      "id": "prod-f6fa9275-004",
+      "name": "Basic Item 4",
+      "category": "home",
+      "price": 141.81,
+      "stock": 107,
+      "rating": 4.8
+    },
+    {
+      "id": "prod-f6fa9275-005",
+      "name": "Elite Item 5",
+      "category": "clothing",
+      "price": 466.37,
+      "stock": 78,
+      "rating": 2
+    },
+    {
+      "id": "prod-f6fa9275-006",
+      "name": "Basic Item 6",
+      "category": "sports",
+      "price": 56.71,
+      "stock": 185,
+      "rating": 1.3
+    },
+    {
+      "id": "prod-f6fa9275-007",
+      "name": "Elite Item 7",
+      "category": "home",
+      "price": 16.54,
+      "stock": 74,
+      "rating": 4.6
+    },
+    {
+      "id": "prod-f6fa9275-008",
+      "name": "Basic Item 8",
+      "category": "clothing",
+      "price": 499.43,
+      "stock": 54,
+      "rating": 1.9
+    },
+    {
+      "id": "prod-f6fa9275-009",
+      "name": "Elite Item 9",
+      "category": "home",
+      "price": 123.96,
+      "stock": 192,
+      "rating": 1
+    },
+    {
+      "id": "prod-f6fa9275-010",
+      "name": "Pro Item 10",
+      "category": "home",
+      "price": 47.34,
+      "stock": 50,
+      "rating": 2
+    },
+    {
+      "id": "prod-f6fa9275-011",
+      "name": "Elite Item 11",
+      "category": "electronics",
+      "price": 461.12,
+      "stock": 190,
+      "rating": 2
+    },
+    {
+      "id": "prod-f6fa9275-012",
+      "name": "Basic Item 12",
+      "category": "electronics",
+      "price": 455.07,
+      "stock": 31,
+      "rating": 3.4
+    },
+    {
+      "id": "prod-f6fa9275-013",
+      "name": "Basic Item 13",
+      "category": "electronics",
+      "price": 245.53,
+      "stock": 19,
+      "rating": 1.7
+    },
+    {
+      "id": "prod-f6fa9275-014",
+      "name": "Standard Item 14",
+      "category": "clothing",
+      "price": 134.32,
+      "stock": 156,
+      "rating": 2.6
+    },
+    {
+      "id": "prod-f6fa9275-015",
+      "name": "Basic Item 15",
+      "category": "sports",
+      "price": 179.93,
+      "stock": 185,
+      "rating": 2.4
+    }
+  ],
+  "aggregations": {
+    "books": {
+      "count": 1,
+      "inventoryValue": 4120.48
+    }
+  }
+}
